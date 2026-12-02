@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DFW Albanians — Certified Diaspora Material</title>
+  <meta name="description" content="The unofficial Albanian corner of Dallas–Fort Worth. Byrek, raki, and captions for the family group chat.">
+  <meta name="theme-color" content="#d21f2b">
+  <meta property="og:title" content="DFW Albanians — Certified Diaspora Material">
+  <meta property="og:description" content="Byrek, raki, weddings that start at 7 and end at 3. Downloadable proof for the group chat.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="DFW Albanians home">
+      <img src="assets/favicon.svg" alt="" width="42" height="42">
+      <span>DFW <b>ALBANIANS</b></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#generator">The lab</a>
+      <a href="#collection">The collection</a>
+      <a href="#rules">House rules</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Mirë se vini · Dallas–Fort Worth</p>
+        <h1>Your nënë is going to forward this.</h1>
+        <p class="lede">Byrek. Raki. Weddings that start at 7 and end at 3. The unofficial Albanian corner of North Texas, now with downloadable proof.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#generator">Make one</a>
+          <a class="btn ghost" href="#collection">Browse the collection</a>
+        </div>
+        <p class="hero-note">No sign-ups. No tracking. Just raki-level confidence.</p>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="hero-card-top">DFW · SHQIPËRI</div>
+        <img src="assets/favicon.svg" alt="" width="240" height="240">
+        <div class="hero-card-bottom">KUQ E ZI<br>QË NGA TEXAS</div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>PO</span><span>NORMAL</span><span>HAJDE BRE</span><span>BYREK O'CLOCK</span><span>NUK KA PROBLEM</span><span>SHQIPE</span><span>FALEMINDERIT</span><span>KU JE?</span>
+        <span>PO</span><span>NORMAL</span><span>HAJDE BRE</span><span>BYREK O'CLOCK</span><span>NUK KA PROBLEM</span><span>SHQIPE</span><span>FALEMINDERIT</span><span>KU JE?</span>
+      </div>
+    </div>
+
+    <section id="generator" class="section generator">
+      <div class="section-head">
+        <p class="kicker">The lab</p>
+        <h2>Captions for the family group chat.</h2>
+        <p>Pick a template, type the captions, download the evidence. Nothing leaves your browser.</p>
+      </div>
+
+      <div class="lab">
+        <form id="caption-form" class="lab-form" autocomplete="off">
+          <label class="field">
+            <span>Template</span>
+            <select id="template">
+              <option value="kuqzi">Kuq e Zi — flag energy</option>
+              <option value="byrek">Byrek — flaky and dangerous</option>
+              <option value="raki">Raki — confidence in a glass</option>
+              <option value="dasma">Dasma — wedding season</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Top text</span>
+            <input id="top-text" type="text" maxlength="80" value="When nëna says 'just one coffee'">
+          </label>
+          <label class="field">
+            <span>Bottom text</span>
+            <input id="bottom-text" type="text" maxlength="80" value="Three hours and two byreks later">
+          </label>
+          <div class="lab-actions">
+            <button class="btn" type="submit">Update preview</button>
+            <button class="btn ghost" type="button" id="download">Download PNG</button>
+          </div>
+          <p class="field-note">1080 × 1080. Ready for WhatsApp, Instagram, or your uncle's Facebook.</p>
+        </form>
+
+        <div class="preview-wrap">
+          <canvas id="preview-canvas" width="1080" height="1080" role="img" aria-label="Caption preview"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="section">
+      <div class="section-head">
+        <p class="kicker">The collection</p>
+        <h2>Fresh from the group chat.</h2>
+        <p>Certified diaspora material. Copy the caption, send it to the family, receive 47 voice notes.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card kuqzi">
+          <span class="tag">NËNA</span>
+          <p class="caption-top">Mom: We have food at home.</p>
+          <p class="caption-bottom">The food at home: byrek, gjizë, and a cousin you haven't met.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card dasma">
+          <span class="tag">DASMA</span>
+          <p class="caption-top">Wedding invitation: 7 PM.</p>
+          <p class="caption-bottom">Actual start: 9:47 PM. The raki started at 6.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card raki">
+          <span class="tag">RAKI</span>
+          <p class="caption-top">Raki: 40%.</p>
+          <p class="caption-bottom">Confidence: 100%. Singing ability: 300%.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card byrek">
+          <span class="tag">BYREK</span>
+          <p class="caption-top">Me: I'm full.</p>
+          <p class="caption-bottom">Nëna: Sit down. You haven't eaten.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card kuqzi">
+          <span class="tag">TRAFFIC</span>
+          <p class="caption-top">635 at 5 PM.</p>
+          <p class="caption-bottom">Still faster than the road to Valbonë.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card dasma">
+          <span class="tag">GPS</span>
+          <p class="caption-top">Albanian GPS:</p>
+          <p class="caption-bottom">Turn left after the Mercedes. If you pass the byrek shop, you've gone too far.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card raki">
+          <span class="tag">GROUP CHAT</span>
+          <p class="caption-top">Two Albanians in a group chat.</p>
+          <p class="caption-bottom">Four minutes later: a wedding, a new WhatsApp group, and 200 unread messages.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+
+        <article class="card byrek">
+          <span class="tag">GUEST ROOM</span>
+          <p class="caption-top">New apartment. Empty.</p>
+          <p class="caption-bottom">Parents arrive with six bags of food, a rug, and a coffee set.</p>
+          <button class="copy" type="button">Copy caption</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="rules" class="section rules">
+      <div class="section-head">
+        <p class="kicker">House rules</p>
+        <h2>There are only three.</h2>
+      </div>
+      <div class="rules-grid">
+        <article class="rule">
+          <span class="rule-number">01</span>
+          <h3>Bring byrek or don't come.</h3>
+          <p>Store-bought is acceptable. Bare-handed is not.</p>
+        </article>
+        <article class="rule">
+          <span class="rule-number">02</span>
+          <h3>One raki is never one raki.</h3>
+          <p>It is a greeting, a negotiation, and a medical treatment.</p>
+        </article>
+        <article class="rule">
+          <span class="rule-number">03</span>
+          <h3>Everyone gets fed.</h3>
+          <p>Albanian or not. Hungry or not. Sit down.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/favicon.svg" alt="" width="34" height="34">
+      <span>DFW ALBANIANS</span>
+    </div>
+    <p>Made in Dallas–Fort Worth with raki and stubbornness.</p>
+    <p class="footer-fine">No cookies. No analytics. No byrek wasted. <span id="year"></span></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
