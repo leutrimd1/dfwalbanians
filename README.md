@@ -1,8 +1,9 @@
 # dfwalbanians.org
 
-DFW Albanians — a small, static, Albanian-flavoured corner of the internet. No backend, no
-cookies, no analytics. A caption builder renders to a canvas at 1080×1080 and downloads locally;
-the gallery copies a caption to the clipboard.
+DFW Albanians — a community group site for Albanians in Dallas–Fort Worth. Static, no backend,
+no cookies, no analytics. This is the informal v0.1; a more formal organization site will replace
+it later. The copy is deliberately light, but the structure (who we are, what we do, events,
+newcomer FAQ, contact) is ready to grow.
 
 ## Layout
 
@@ -10,16 +11,16 @@ the gallery copies a caption to the clipboard.
 public/
   index.html
   assets/
-    app.js        caption renderer, download, copy buttons
     style.css
-    favicon.svg   red square, black double-headed eagle
-    icon-180.png  apple-touch-icon
-    eagle.svg     watermark used by the canvas
-    eagle-light.svg
-  CNAME           dfwalbanians.org
+    favicon.svg     red rounded square with the double-headed eagle
+    icon-180.png    apple-touch-icon
+  CNAME
   .nojekyll
+  robots.txt
 .github/workflows/pages.yaml
 ```
+
+The eagle is the public-domain Albanian flag emblem (mirrored half-paths), recoloured for the site.
 
 ## Local preview
 
@@ -32,7 +33,7 @@ Open `http://localhost:4173` or `http://<lan-ip>:4173`.
 ## Deploy
 
 Static site on GitHub Pages. Push to `main`; `.github/workflows/pages.yaml` uploads `public/` and
-deploys it to the `github-pages` environment. Pages must be set to **GitHub Actions** as the source.
+deploys it to the `github-pages` environment. Pages is set to **GitHub Actions** as the source.
 
 DNS at Porkbun:
 
@@ -42,5 +43,9 @@ DNS at Porkbun:
 | `@` | AAAA | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 | `www` | CNAME | `leutrimd1.github.io` |
 
-Set the custom domain to `dfwalbanians.org` in the repository's Pages settings; GitHub provisions
-the certificate. Enforce HTTPS once the certificate is issued.
+Custom domain: `dfwalbanians.org`, certificate issued by GitHub Pages, HTTPS enforced.
+
+## Open placeholders
+
+- `hello@dfwalbanians.org` is shown as the contact address; the mailbox is not set up yet.
+- Event dates are samples until the calendar is final.
